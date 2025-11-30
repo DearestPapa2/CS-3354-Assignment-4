@@ -1,9 +1,8 @@
-# SWE-Asg4
+Names and Net IDs:
+Emil Mathew (EBM 210001)
+Patrick Waters (PMW220001)
+Scott Tran (STT220004)
 
-Team Member:
-Anthony Dye - awd240000
-Sathwika Thatiparthi - sxt220150
-Mekha Mathew - mam220020
 
 Project Overview
 This GitHub Repository contains the automatically generated test cases for Stack.java by using three 
