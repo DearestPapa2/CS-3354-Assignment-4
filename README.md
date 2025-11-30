@@ -4,27 +4,18 @@ Patrick Waters (PMW220001)
 Scott Tran (STT220004)
 
 
-Project Overview
-This GitHub Repository contains the automatically generated test cases for Stack.java by using three 
-different approaches
-  1) EvoSuite
-  2) Randoop
-  3) ChatGPT
-The main goal of this project was to compare these three approaches in terms of coverage, and usability
+This repository holds automatically generated test suites for Stack.java created with three tools: EvoSuite, Randoop, and ChatGPT. The project’s purpose is to compare these three approaches in terms of code coverage and how easy they are to use.
 
-Directory Structure:
-├── pom.xml
-├── README.md
-│
-├── src/
-│ └── Stack.java
-│
-└── test/
- ├── chatgpt/
- │ └── ChatGPTTest.java
- ├── randoop/
- │ ├── RegressionTest0.java
- │ └── ErrorTest0.java
- └── evosuite/
- ├── EvoSuiteTest.java
- └── EvoSuiteRegressionTest.java 
+The project layout is:
+
+pom.xml and README.md in the root
+
+src/ containing Stack.java
+
+test/ containing three subfolders:
+
+chatgpt/ with ChatGPTTest.java
+
+randoop/ with RegressionTest0.java and ErrorTest0.java
+
+evosuite/ with EvoSuiteTest.java and EvoSuiteRegressionTest.java 
